@@ -1,0 +1,11 @@
+{
+  "version": "0.5.1",
+  "notes": "Nouvelle version de Pulse",
+  "pub_date": "2026-12-21T07:08:23Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbnB4SUUrUnlrV3lmdXpYTFNZdlB3aHRaaHNWNkdQZVlUSmdwWUwvSnVNOEJqU3N5QXFxNHM0eHF5RFVjYStNRE1wd1ZiejBLRm1NbTUyMGJLdy9IbFVrL1JLakZlTGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2ODY3CWZpbGU6UHVsc2VfMC41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xCis1ZXFPQmhNOGpVWVl2bzdTcWhueDV3SkJSOHVPVm9oU2M1Szh2cy9OTW0vSzBkTmdFRUhRSzZPVytNZm92Q2NvMWRmU3lvREl5RVFJUGUzL0E2c0NBPT0K",
+      "url": "https://github.com/xSHAW001/Pulse-releases/releases/download/v0.5.1/Pulse_0.5.1_x64-setup.exe"
+    }
+  }
+}
