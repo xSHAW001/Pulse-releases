@@ -1,0 +1,11 @@
+{
+  "version": "0.6.2",
+  "notes": "Nouvelle version de Pulse Studio",
+  "pub_date": "2026-12-31T13:24:15Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbnB4SUUrUnlrVzdXaU5mdHdhaXJjakZLbmgrY1ZXbW1RRTBUZW1mcGplOXYrYXZnZVNVV2l5cGt6M29qZkxuMkpXZ2ZPbzRNb2tKWFA3WTMvbmJ0RDJxeFhseTkvQ0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIyOTgzCWZpbGU6UHVsc2UgU3R1ZGlvXzAuNi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMgovdCtIeDV0aFd5ZUVleHBJc3YyMnpBUFEzekFyamtCZ1FJMWpWR2M5TzdMV1NjVnFtVnZlbmdyQzJ3QmlrMUd4c21wVkx2RStmQk52QzJGRlEyc1pCQT09Cg==",
+      "url": "https://github.com/xSHAW001/Pulse-releases/releases/download/v0.6.2/Pulse-Studio-0.6.2-update.exe"
+    }
+  }
+}
