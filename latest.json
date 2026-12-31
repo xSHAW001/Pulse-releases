@@ -1,11 +1,23 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "notes": "Nouvelle version de Pulse",
-  "pub_date": "2026-12-25T05:14:33Z",
+  "pub_date": "2026-12-31T09:59:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbnB4SUUrUnlrVzB6cG9KdnFJRlBBVnd2SFUwYzFHYTdoNVR3QS91NStyUTdHS0JPMXBjSnc0bVVYVnU2bUVqdUh5aFpMTnZHQ2E3VnE5L2ZjS0lGQVVRdER6UmRGY3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc0OTAzCWZpbGU6UHVsc2VfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCncvOUVQRk5XYXVZc0tubGdIcVloa3dBWVNOTkZtbVBxY0NWVzYwVXp0d3lJcDl2QU9WbXBwaDVaTTR2MWNRdzMvTHdNMjRhSWFGSWJuVXdmTEN4WUJ3PT0K",
-      "url": "https://github.com/xSHAW001/Pulse-releases/releases/download/v0.6.0/Pulse_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbnB4SUUrUnlrV3psK3QybThSK2VwcGNxemJ0OEZNS1ljdVllbGxOazdrNHFnRlMvQWRsN25uMWs0Tm1RWVhhSGZDNnZyYXRFeXpCRlhBS24xTzNDRUtRb1pBK0hmWFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEwNTU0CWZpbGU6UHVsc2VfMC42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xCk1iR2N6K2RWNGZuUEFMck42TG5YMEVYSWsrNDlWN2xoQ3NMQU8vWHZLWE5kVGpiOE95N2Nrek1TdGxaL21kZ2FSTnBFOGI2Q2NSSU9TOHF6blNBMkNBPT0K",
+      "url": "https://github.com/xSHAW001/Pulse-releases/releases/download/v0.6.1/Pulse_0.6.1_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbnB4SUUrUnlrVzhpbjUwSzdzS3BlczNCM0NMU05tUzl0ZjIwMUd0MGhNZVdPZVVYNVozenhyeDVuTmQ4NTBBdDJMVHZ2OWVkbkVQUEZWMm5VS3lINlAvb2JpbnhpdUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEwMjU4CWZpbGU6UHVsc2UuYXBwLnRhci5negl2ZXJzaW9uOjAuNi4xCnJPYzZwTGZBOXdkNWdZVWozTG9zMjRwM1BIQzliMFlxcTVwNENNekNIbmx5WnBIOHQrYzZGVXh2M1Jlb0VudWgrc3FYRHh1dnVRVGJvdnFtdWNDTkNnPT0K",
+      "url": "https://github.com/xSHAW001/Pulse-releases/releases/download/v0.6.1/Pulse.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbnB4SUUrUnlrVzhpbjUwSzdzS3BlczNCM0NMU05tUzl0ZjIwMUd0MGhNZVdPZVVYNVozenhyeDVuTmQ4NTBBdDJMVHZ2OWVkbkVQUEZWMm5VS3lINlAvb2JpbnhpdUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEwMjU4CWZpbGU6UHVsc2UuYXBwLnRhci5negl2ZXJzaW9uOjAuNi4xCnJPYzZwTGZBOXdkNWdZVWozTG9zMjRwM1BIQzliMFlxcTVwNENNekNIbmx5WnBIOHQrYzZGVXh2M1Jlb0VudWgrc3FYRHh1dnVRVGJvdnFtdWNDTkNnPT0K",
+      "url": "https://github.com/xSHAW001/Pulse-releases/releases/download/v0.6.1/Pulse.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbnB4SUUrUnlrVzZFRjhFNG5MZ1UzUVEwUzdFZ1Z2M1RmRWR5bFQwaWNuVlZJeUkvdjhQUUUrTEFmbUlMNEVhcjdIajROZWU1VGMyUVlLSHFkKy8vbDdObnlhQ1FYMkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEwNDkxCWZpbGU6UHVsc2VfMC42LjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjYuMQo1ODRKc3c4NkNLV0FtaDFpUkFlbko1clk4UU9ZSnpFMEJxWCt2cCs1dUlBVlZFREFwVnNYQkY0bFdkVVY1LzBCbFNvWTJWOC93WFI4VWNNcEJkZThCZz09Cg==",
+      "url": "https://github.com/xSHAW001/Pulse-releases/releases/download/v0.6.1/Pulse_0.6.1_amd64.AppImage"
     }
   }
 }
